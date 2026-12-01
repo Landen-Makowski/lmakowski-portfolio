@@ -6,11 +6,24 @@ This repository contains my personal portfolio website which highlights my backg
 
 I'm excited to showcase walkthroughs of different OSINT investigations and projects that I have worked on.
 
-## Featured Projects:
+## Site Link
+
+- https://lmakowski-portfolio.netlify.app/
+
+## Featured Projects
 
 - A Financial Intelligence Investigation
 - An OSINT Missing Persons Case
 - An OSINT Geolocation Investigation
+
+## Technologies Used
+
+- HTML
+- CSS
+- JavaScript
+- ScrollReveal
+- GLightbox
+- Netlify
 
 ## Future Development
 
