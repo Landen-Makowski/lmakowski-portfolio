@@ -8,10 +8,19 @@
       content="An OSINT CTF walkthrough demonstrating network forensics and blockchain analysis to trace a Bitcoin transaction."
     >
     <!-- Matches the dark navy blue used in my personal logo -->
-    <meta name="theme-color" content="#0D1622">
+    <meta name="theme-color" content="#182638">
     <meta name="author" content="Landen Makowski">
 
-    <link rel="icon" type="image/png" href="images/LMicon.png">
+    <!--CSS Link-->
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="icon" type="image/png" href="images/Landen_Logo.png">
+
+    <!--GLightbox Picture Link-->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/glightbox/dist/css/glightbox.min.css"
+    >
 
     <title>Following the Money | Landen Makowski</title>
   </head>
@@ -20,23 +29,46 @@
     <header>
       <a href="index.html">
         <img
-          src="images/LMlogo.png"
+          src="images/Landen_Logo.png"
           alt="LM logo - Landen Makowski"
           width="200"
         >
       </a>
       <nav aria-label="Main navigation">
         <ul>
-          <li><a href="index.html#about">About</a></li>
-          <li><a href="index.html#skills">Skills</a></li>
-          <li><a href="index.html#projects">Projects</a></li>
-          <li><a href="index.html#contact">Contact</a></li>
+          <li>
+            <a href="index.html#about">
+              <span class="nav-icon">♙</span>
+              <span>About</span>
+            </a>
+          </li>
+          <li>
+            <a href="index.html#skills">
+              <span class="nav-icon">🛠</span>
+              <span>Skills</span>
+            </a>
+          </li>
+          <li>
+            <a href="index.html#projects">
+              <span class="nav-icon">◇</span>
+              <span>Projects</span>
+            </a>
+          </li>
+          <li>
+            <a href="index.html#contact">
+              <span class="nav-icon">✉</span>
+              <span>Contact</span>
+            </a>
+          </li>
         </ul>
+        <button id="theme-toggle" type="button">
+          ☾ Dark Mode
+        </button>
       </nav>
     </header>
     <main>
       <article>
-        <header>
+        <header class="case-study-header">
           <h1>Following the Money: A Financial Intelligence Investigation</h1>
           <p>
             OSINT CTF Walkthrough | Network Forensics &amp;
@@ -49,11 +81,16 @@
             This challenge involved investigating a suspected ransomware-related cryptocurrency transaction using a provided packet capture (PCAP). The objective was to identify the receiving Bitcoin wallet address shared by the threat actors and determine which sending wallet transferred approximately 350.21 BTC to that address. Using network analysis and publicly available blockchain records, I worked to identify both wallets, trace the transaction, and verify the cryptocurrency amount.
           </p>
           <figure>
+            <a
+              href="images/challenge-description.png"
+              class="glightbox"
+              data-gallery="financial-intel"
+              data-description="Figure 1. Original challenge scenario and investigative objectives.">
             <img
               src="images/challenge-description.png"
               alt="Original financial intelligence CTF scenario describing the ransomware investigation and its objectives."
-              width="400"
-            >
+              width="400">
+            </a>
             <figcaption>
               Figure 1. Original challenge scenario and investigative objectives.
             </figcaption>
@@ -76,11 +113,16 @@
             I began by examining the provided PCAP file using a publicly available PCAP analysis tool. The goal was to locate relevant information within the captured network traffic. By reviewing the extracted artifacts and word cloud, I identified a Bitcoin wallet address that could serve as a starting point for further investigation.
           </p>
           <figure>
-            <img
-              src="images/wordcloud.png"
-              alt="Word cloud extracted from the PCAP containing cryptocurrency-related terms and a Bitcoin address."
-              width="600"
-            >
+            <a
+              href="images/wordcloud.png"
+              class="glightbox"
+              data-gallery="financial-intel"
+              data-description="Figure 2. Extracted PCAP artifacts displayed as a word cloud.">
+              <img
+                src="images/wordcloud.png"
+                alt="Word cloud extracted from the PCAP containing cryptocurrency-related terms and a Bitcoin address."
+                width="600">
+            </a>
             <figcaption>
               Figure 2. Extracted PCAP artifacts displayed as a word cloud.
             </figcaption>
@@ -99,11 +141,16 @@
             </p>
             </details>
           <figure>
-            <img
-              src="images/bitcoin.png"
-              alt="Blockchain explorer showing the incoming and outgoing Bitcoin transactions, associated addresses, and transfer amounts."
-              width="800"
-            >
+            <a
+              href="images/bitcoin.png"
+              class="glightbox"
+              data-gallery="financial-intel"
+              data-description="Figure 3. Blockchain transaction history used to trace the transfer between wallets.">
+              <img
+                src="images/bitcoin.png"
+                alt="Blockchain explorer showing the incoming and outgoing Bitcoin transactions, associated addresses, and transfer amounts."
+                width="800">
+            </a>
             <figcaption>
               Figure 3. Blockchain transaction history used to trace the transfer between wallets.
             </figcaption>
@@ -151,5 +198,8 @@
     <footer>
       <p>&copy; 2026 Landen Makowski</p>
     </footer>
+    <script src="https://unpkg.com/scrollreveal"></script>
+    <script src="https://cdn.jsdelivr.net/npm/glightbox/dist/js/glightbox.min.js"></script>
+    <script src="utilities.js"></script>
   </body>
 </html>
