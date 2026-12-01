@@ -20,6 +20,7 @@ I'm excited to showcase walkthroughs of different OSINT investigations and proje
 
 - HTML
 - CSS
+- Codespaces and extensions
 - JavaScript
 - ScrollReveal
 - GLightbox
