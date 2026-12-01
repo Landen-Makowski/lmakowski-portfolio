@@ -1,6 +1,6 @@
 # Landen Makowski | Portfolio
 
-## About This Project
+## About This Portfolio
 
 This repository contains my personal portfolio website which highlights my background in Criminal Justice and Information Science, with a focus on open-source intelligence (OSINT), cybersecurity, and intelligence analysis.
 
