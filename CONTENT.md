@@ -111,7 +111,7 @@ Using publicly available information, I reconstructed his final known movements 
 
 The goal was not to claim a solution to the disappearance. Instead, the project focused on organizing the available information, identifying gaps in the known timeline, and demonstrating how OSINT methods can be applied to a real unresolved case.
 
-Investigation Resources
+Investigation Resources:
 The investigation relied entirely on publicly available information and open-source research techniques.
 
 Public CCTV footage
@@ -157,7 +157,7 @@ A publicly discussed possibility was that he may have continued toward a nearby 
 
 This did not establish where Trevor went after the final CCTV footage. Instead, it demonstrated why the available geographic information alone cannot determine his destination.
 
-Investigative Questions
+Investigative Questions:
 The reconstruction raised several questions that could not be resolved using publicly available information.
 
 What happened after Trevor left the area covered by the final publicly available CCTV camera?
@@ -165,7 +165,7 @@ Did additional CCTV systems exist along his possible routes?
 What destination was Trevor actually traveling toward after his final confirmed sighting?
 Could environmental conditions, traffic, or the nearby canal have played a role in his disappearance?
 Could additional historical imagery or newly recovered records provide information that was unavailable at the time?
-Investigation Limits
+Investigation Limits:
 This case demonstrated an important limitation of open-source intelligence: publicly available information can help organize and verify known evidence, but it cannot always fill gaps where evidence does not exist.
 
 Much of the CCTV footage from the area was no longer available, and the publicly accessible material does not establish what happened after Trevor's final confirmed sighting.
@@ -185,7 +185,7 @@ This challenge provided a single photograph of a location that appeared to be pa
 
 Solving the challenge required identifying visual clues in the original image, searching for related imagery across public sources, and comparing permanent physical features of the site across ground-level and satellite imagery.
 
-Investigation Resources
+Investigation Resources:
 The investigation relied entirely on publicly available sources and visual comparison techniques.
 
 Google reverse image search
