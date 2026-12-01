@@ -12,39 +12,68 @@
     <meta name="author" content="Landen Makowski">
 
     <!-- Sets the browser's theme color on supported devices to match logo -->
-    <meta name="theme-color" content="#0D1622">
+    <meta name="theme-color" content="#182638">
 
-    <link rel="icon" type="image/png" href="images/LMicon.png">
+    <!--CSS Link-->
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="icon" type="image/png" href="images/Landen_Logo.png">
 
     <title>Landen Makowski | Portfolio</title>
   </head>
   <body>
+    <!-- Keyboard Navigation -->
+    <a class="skip-link" href="#main-content">Skip to main content</a>
     <header>
       <a href="index.html">
         <img
-          src="images/LMlogo.png"
+          src="images/Landen_Logo.png"
           alt="LM logo - Landen Makowski"
           width="200"
         >
       </a>
       <nav aria-label="Main navigation">
         <ul>
-          <li><a href="#about">About</a></li>
-          <li><a href="#skills">Skills</a></li>
-          <li><a href="#projects">Projects</a></li>
-          <li><a href="#contact">Contact</a></li>
+          <li>
+            <a href="#about">
+              <span class="nav-icon">♙</span>
+              <span>About</span>
+            </a>
+          </li>
+          <li>
+            <a href="#skills">
+              <span class="nav-icon">🛠</span>
+              <span>Skills</span>
+            </a>
+          </li>
+          <li>
+            <a href="#projects">
+              <span class="nav-icon">◇</span>
+              <span>Projects</span>
+            </a>
+          </li>
+          <li>
+            <a href="#contact">
+              <span class="nav-icon">✉</span>
+              <span>Contact</span>
+            </a>
+          </li>
         </ul>
+        <button id="theme-toggle" type="button">
+          ☾ Dark Mode
+        </button>
       </nav>
     </header>
     <main>
+      <main id="main-content"></main>
       <!-- Introduction -->
-      <section id="intro" aria-labelledby="intro-heading">
+      <section id="intro" aria-labelledby="intro-heading" class="intro">
         <h1 id="intro-heading">Landen Makowski</h1>
         <p>
-          Criminal Justice | Open-Source Intelligence | Cybersecurity
+          Criminal Justice | Open-Source Intelligence | Threat Assessment
         </p>
         <p>
-          A personal portfolio showcasing my academic background, technical interests, and investigative experience through selected projects and OSINT case studies.
+          My personal portfolio showcasing my academic background, technical interests, and investigative experience through selected projects and OSINT case studies.
         </p>
       </section>
       <!-- About -->
@@ -56,7 +85,7 @@
           width="250"
         >
         <p>
-          My name is Landen Makowski, and I am a Criminal Justice and Information Science student at Michigan State University with interests in open-source intelligence (OSINT), cybersecurity, and intelligence analysis.
+          I am a Criminal Justice and Information Science student at Michigan State University with interests in open source intelligence (OSINT), cybersecurity, and intelligence analysis.
         </p>
         <p>
           This portfolio documents my academic and technical development while showcasing projects that demonstrate investigative research, problem-solving, and analytical skills.
@@ -68,7 +97,7 @@
           Through academic coursework, internship experience, and independent OSINT challenges, I have developed an interest in digital investigations, geolocation, cyber threat intelligence, and information verification.
         </p>
         <p>
-          I am particularly interested in applying these skills to intelligence and security-related work.
+          I am particularly interested in applying these skills to intelligence and security-related work in both the private and public sectors.
         </p>
       </section>
       <!-- Skills -->
@@ -110,13 +139,11 @@
       <section id="projects" aria-labelledby="projects-heading">
         <h2 id="projects-heading">Projects</h2>
         <article>
-          <article>
             <h3>
               <a href="financial-intel.html">
                 Following the Money: A Financial Intelligence Investigation
               </a>
             </h3>
-            <p>OSINT CTF Walkthrough | Network Forensics &amp; Blockchain Analysis</p>
             <p>
               An investigation involving network forensics and blockchain analysis to identify the sending and receiving Bitcoin wallets associated with a suspected ransomware transaction.
             </p>
@@ -125,10 +152,39 @@
                 View Full Investigation
               </a>
             </p>
-          </article>
-          <h3>Future Projects</h3>
+        </article>
+        <article>
+          <h3>
+            <a href="missing-persons.html">
+              OSINT Missing Persons Case Analysis
+            </a>
+          </h3>
           <p>
-            As this portfolio develops, I plan to include additional projects involving cyber threat intelligence research, OSINT investigations, geolocation, security and risk assessment, and academic research related to criminal justice and intelligence.
+            A case study using publicly available CCTV footage, geolocation,
+            mapping, and open-source research to reconstruct the final known
+            movements of a missing person and evaluate unresolved investigative
+            questions.
+          </p>
+          <p>
+            <a href="missing-persons.html">
+              View Full Investigation
+            </a>
+          </p>
+        </article>
+        <article>
+          <h3>
+            <a href="geolocation.html">
+              OSINT Geolocation Investigation
+            </a>
+          </h3>
+          <p>
+            A project demonstrating the use of publicly available information,
+            visual clues, maps, and verification techniques to identify a location.
+          </p>
+          <p>
+            <a href="geolocation.html">
+              View Full Investigation
+            </a>
           </p>
         </article>
       </section>
@@ -150,5 +206,7 @@
     <footer>
       <p>Copyright &copy; 2026 Landen Makowski</p>
     </footer>
+    <script src="https://unpkg.com/scrollreveal"></script>
+    <script src="utilities.js"></script>
   </body>
 </html>
